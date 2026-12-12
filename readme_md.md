@@ -11,16 +11,7 @@ Alongside database schema design and data population, this repository contains a
 
 ---
 
-## 🗂️ Repository Structure
 
-```text
-├── Project_1_HR_DATABSAE_TASK.sql          # Complete T-SQL script covering Tasks 1 to 5 & Final Advanced Queries
-├── Project-1(HR DATABASE MANAGEMENT SYSTEM).pdf  # Project guide, ER diagrams, schema DDL/DML, and problem statements
-├── HR_Database_Management_System_Report.pdf      # Technical analysis report, data quality review, and recommendations
-└── README.md                               # Project documentation
-```
-
----
 
 ## 🏗️ Database Schema & Architecture
 
