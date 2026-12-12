@@ -97,7 +97,7 @@ The query script (`Project_1_HR_DATABSAE_TASK.sql`) is organized into structured
    GO
    ```
 3. **Build Schema & Seed Data**:
-   * Extract and execute the `CREATE TABLE` and `INSERT INTO` statements from `Project-1(HR DATABASE MANAGEMENT SYSTEM).pdf` in dependency order:
+   * Extract and execute the `CREATE TABLE` and `INSERT INTO` statements from the ER diagram in dependency order:
      1. `regions` $\rightarrow$ `countries` $\rightarrow$ `locations`
      2. `jobs` $\rightarrow$ `departments`
      3. `employees` $\rightarrow$ `dependents`
